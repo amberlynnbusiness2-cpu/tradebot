@@ -1,0 +1,2 @@
+# tradebot
+automatic trading bot
